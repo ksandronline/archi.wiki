@@ -1,1 +1,1 @@
-[Основная страница](Home.md) - [archi.py](https://github.com/ksandronline/archi/wiki/archi)
+[Основная страница](https://github.com/ksandronline/archi/wiki) - [archi.py](https://github.com/ksandronline/archi/wiki/archi)
