@@ -1,1 +1,1 @@
-[Основная страница](https://github.com/ksandronline/archi/wiki) - [archi.py](https://github.com/ksandronline/archi/wiki/archi) - [сайт](http://archi.ksandr.online)
+[Основная страница](https://github.com/ksandronline/archi/wiki) - [archi.py](https://github.com/ksandronline/archi/wiki/archi) - [сайт](http://archi.ksandr.online) - [Страница загрузки](http://archi.ksandr.online/downloads/)
