@@ -95,3 +95,9 @@ thrd_txt.start()
 ```
 
 Файл [archi.py](https://github.com/ksandronline/archi/blob/main/airootfs/skel/Desktop/archi.py) в репозитории.
+
+###### Скриншоты
+
+![image](https://raw.githubusercontent.com/ksandronline/archi/main/screenshot-0.png)
+
+![image](https://raw.githubusercontent.com/ksandronline/archi/main/screenshot-1.png)
