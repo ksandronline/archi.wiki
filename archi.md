@@ -91,7 +91,7 @@ thrd_txt = Thread(target=read_flog, daemon=True)
 thrd_txt.start()
 ```
 
-Файл [archi.py](https://github.com/ksandronline/archi/blob/main/airootfs/ets/skel/Desktop/archi.py) в репозитории.
+Файл [archi.py](https://github.com/ksandronline/archi/blob/main/airootfs/etc/skel/Desktop/archi.py) в репозитории.
 
 ###### Скриншоты
 
