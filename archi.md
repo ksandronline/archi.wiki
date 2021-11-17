@@ -37,9 +37,6 @@
 
 **basic_configure()** - базовая конфигурация системы, рекомендуемая в [официальном руководстве](https://wiki.archlinux.org/title/Installation_guide_(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9)#%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B)
 
-**install_pamac()** - установка менеджера пакетов pamac из репозитория AUR.
-clone_and_makepkg(), demote() две вспомогательные функции для install_pamac.
-
 **_run()** - выполняет команду в отдельном процессе, весь вывод отправляет в log-файл.
 В качестве аргументов должен быть список, первый аргументом которого исполняемая программа, последующие - её аргумента.
 
@@ -98,6 +95,6 @@ thrd_txt.start()
 
 ###### Скриншоты
 
-![image](https://raw.githubusercontent.com/ksandronline/archi/main/screenshot-0.png)
+![image](screenshot-0.png)
 
-![image](https://raw.githubusercontent.com/ksandronline/archi/main/screenshot-1.png)
+![image](screenshot-1.png)
